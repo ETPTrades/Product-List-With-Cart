@@ -1,5 +1,6 @@
 import "./App.css";
 import Product from "./Components/Product.jsx";
+import Cart from "./Components/Cart.jsx";
 import { useState, useEffect } from "react";
 function App() {
   const [data, setData] = useState([]);
@@ -27,12 +28,13 @@ function App() {
           <Product
             key={item.name}
             image={item.image}
-            title={item.name}
+            name={item.name}
             category={item.category}
             price={item.price}
           />
         );
       })}
+      <Cart />
     </>
   );
 }

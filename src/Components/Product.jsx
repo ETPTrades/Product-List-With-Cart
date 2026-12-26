@@ -1,4 +1,6 @@
-const Product = ({ image, title, category, price }) => {
+import Button from "./Button.jsx";
+import Text from "./Text.jsx";
+const Product = ({ image, name, category, price }) => {
   return (
     <>
       <picture>
@@ -12,6 +14,8 @@ const Product = ({ image, title, category, price }) => {
         />
         <img src={image.mobile} alt="" />
       </picture>
+      <Button />
+      <Text category={category} name={name} price={price} />
     </>
   );
 };
