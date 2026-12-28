@@ -7,6 +7,10 @@
   padding: 0;
 }
 
+body {
+  background-color: var(--rose-50);
+}
+
 img,
 picture,
 video,
@@ -58,8 +62,8 @@ PROJECT STYLES */
   --rose-50: hsl(20, 50%, 98%);
   --red: hsl(14, 86%, 42%);
   --green: hsl(159, 69%, 38%);
-  --black: hsl(0, 0, 0);
-  --white: hsl(0, 0, 100%);
+  --black: hsl(0, 0%, 0);
+  --white: hsl(0, 0%, 100%);
   /* FONTS */
   --page-header-size: 2.5rem;
   --add-btn-size: 0.874rem;
@@ -67,6 +71,7 @@ PROJECT STYLES */
   --cart-header-size: 1.5rem;
   --bold: 700;
   --semi-bold: 600;
+  /* COMBINE DUPLICATE FONT SIZES */
 }
 
 body {

@@ -22,18 +22,23 @@ function App() {
   }, []);
   return (
     <>
-      <h1>Desserts</h1>
-      {data.map((item) => {
-        return (
-          <Product
-            key={item.name}
-            image={item.image}
-            name={item.name}
-            category={item.category}
-            price={item.price}
-          />
-        );
-      })}
+      <div className="container">
+        <h1>Desserts</h1>
+        <ul>
+          {data.map((item) => {
+            return (
+              <li key={item.name}>
+                <Product
+                  image={item.image}
+                  name={item.name}
+                  category={item.category}
+                  price={item.price}
+                />
+              </li>
+            );
+          })}
+        </ul>
+      </div>
       <Cart />
     </>
   );
