@@ -7,12 +7,9 @@ const Product = ({ image, name, category, price }) => {
         <picture>
           <source
             srcSet={image.tablet}
-            media="(min-width: 768px) and (max-width: 900px)"
+            media="(min-width: 768px) and (max-width: 1220px)"
           />
-          <source
-            srcSet={image.desktop}
-            media="(min-width: 901px) and (max-width: 1140px)"
-          />
+          <source srcSet={image.desktop} media="(min-width: 1221px)" />
           <img className="product-image" src={image.mobile} alt="" />
         </picture>
         <Button />

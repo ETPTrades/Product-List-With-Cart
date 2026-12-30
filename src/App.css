@@ -1,31 +1,23 @@
 .container {
-    /* border: 2px solid red; */
-    /* margin: 24px; */
-    background-color: var(--white);
-    width: clamp(300px, 70vw, 1220px);
     margin: 24px auto;
+    background-color: var(--white);
+    width: clamp(300px, 90vw, 1220px);
+}
+
+h1 {
+    margin-block-end: 32px;
 }
 
 ul {
     display: grid;
-    /* row-gap: 32px;
-    column-gap: 24px; */
+    row-gap: 24px;
 }
 
 li {
     list-style: none;
 }
 
-li:last-child {
-    margin-bottom: unset;
-}
-
-.product-container {
-    /* border: 2px solid red; */
-}
-
 .product-image {
-    /* border: 2px solid green; */
     border-radius: 8px;
 }
 
@@ -68,10 +60,21 @@ li:last-child {
 }
 
 .cart-container {
-    /* border: 2px solid green; */
     padding: 24px;
     color: var(--red);
+    border-radius: 12px;
     margin-block-start: 32px;
+}
+
+.cart__flex {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cart__header {
+    font-size: var(--cart-header-size);
+    margin-block-end: 24px;
 }
 
 .cart__message {
@@ -80,11 +83,61 @@ li:last-child {
     color: var(--rose-500);
 }
 
+.cart-image {
+    padding-block: 16px;
+}
+
 /* MEDIA QUERIES */
 
-@media (min-width: 768px) and (max-width: 900px) {
+@media (min-width: 768px) and (max-width: 1440px) {
+    .container {
+        background-color: var(--rose-50);
+    }
+
     ul {
         grid-template-columns: repeat(3, 1fr);
         background-color: var(--rose-50);
+        row-gap: 32px;
+        column-gap: 24px;
+    }
+
+    .cart-container {
+        background-color: var(--white);
+    }
+}
+
+@media (min-width: 1440px) {
+
+    .container {
+        position: relative;
+        background-color: var(--rose-50);
+    }
+
+    .desktop-wrapper {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        grid-template-areas: "left right";
+        column-gap: 32px;
+    }
+
+    .desktop-wrapper__left {
+        grid-area: left;
+    }
+
+    .desktop-wrapper__right {
+        grid-area: right;
+    }
+
+    ul {
+        grid-template-columns: repeat(3, 1fr);
+        background-color: var(--rose-50);
+        row-gap: 32px;
+        column-gap: 24px;
+    }
+
+    .cart-container {
+        background-color: var(--white);
+        grid-area: right;
+        margin-block-start: 0;
     }
 }
